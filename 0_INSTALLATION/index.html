@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        <meta name="author" content="3ndetz">
+        
+        <link rel="shortcut icon" href="../img/favicon.ico">
+        <title>0_Installation - NetTyan</title>
+        <link href="../css/bootstrap.min.css" rel="stylesheet">
+        <link href="../css/fontawesome.min.css" rel="stylesheet">
+        <link href="../css/brands.min.css" rel="stylesheet">
+        <link href="../css/solid.min.css" rel="stylesheet">
+        <link href="../css/v4-font-face.min.css" rel="stylesheet">
+        <link href="../css/base.css" rel="stylesheet">
+        <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" >
+        <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github-dark.min.css" disabled>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+        <script>hljs.highlightAll();</script> 
+    </head>
+
+    <body>
+        <div class="navbar fixed-top navbar-expand-lg navbar-dark bg-primary">
+            <div class="container">
+                <a class="navbar-brand" href="..">NetTyan</a>
+                <!-- Expander button -->
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Expanded navigation -->
+                <div id="navbar-collapse" class="navbar-collapse collapse">
+                        <!-- Main navigation -->
+                        <ul class="nav navbar-nav">
+                            <li class="nav-item">
+                                <a href=".." class="nav-link">Index</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="./" class="nav-link active" aria-current="page">0_Installation</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../1_CONFIG/" class="nav-link">1_Configuration</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../2_USAGE/" class="nav-link">2_Usage</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../CUSTOMIZATION/" class="nav-link">3_Customization</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../DEVELOP/" class="nav-link">4_Development</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../TROUBLESHOOTING/" class="nav-link">Troubleshooting</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../getting-started/" class="nav-link">Getting Started</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Instructions</a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="../instructions/LOCAL_LLM/" class="dropdown-item">Local LLM</a>
+</li>
+                                    
+<li>
+    <a href="../instructions/SOUNDS/" class="dropdown-item">Свои звуки и голос</a>
+</li>
+                                </ul>
+                            </li>
+                        </ul>
+
+                    <ul class="nav navbar-nav ms-md-auto">
+                        <li class="nav-item">
+                            <a href="#" class="nav-link" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">
+                                <i class="fa fa-search"></i> Search
+                            </a>
+                        </li>
+                            <li class="nav-item">
+                                <a rel="prev" href=".." class="nav-link">
+                                    <i class="fa fa-arrow-left"></i> Previous
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a rel="next" href="../1_CONFIG/" class="nav-link">
+                                    Next <i class="fa fa-arrow-right"></i>
+                                </a>
+                            </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row">
+                    <div class="col-md-3"><div class="navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
+    <div class="navbar-header">
+        <button type="button" class="navbar-toggler collapsed" data-bs-toggle="collapse" data-bs-target="#toc-collapse" title="Table of Contents">
+            <span class="fa fa-angle-down"></span>
+        </button>
+    </div>
+
+    
+    <div id="toc-collapse" class="navbar-collapse collapse card bg-body-tertiary">
+        <ul class="nav flex-column">
+            
+            <li class="nav-item" data-bs-level="1"><a href="#0_installation" class="nav-link">0_Installation</a>
+              <ul class="nav flex-column">
+            <li class="nav-item" data-bs-level="2"><a href="#0" class="nav-link">0. Преподготовка</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#1-uv" class="nav-link">1. Установи UV менеджер на систему</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#2-fish-tts-stt" class="nav-link">2. ОПЦИОНАЛЬНО: ДЛЯ КРУТОЙ FISH TTS и STT</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#3" class="nav-link">3. Поставь зависимости</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#4-text-to-speech-tts" class="nav-link">4. Установка Text To Speech (TTS)</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#6-docker-" class="nav-link">6. Docker-сервисы</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#_1" class="nav-link">Финал</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#_2" class="nav-link">Дополнительно</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+              </ul>
+            </li>
+        </ul>
+    </div>
+</div></div>
+                    <div class="col-md-9" role="main">
+
+<h1 id="0_installation">0_Installation</h1>
+<h2 id="0">0. Преподготовка</h2>
+<h3 id="01-ffmpeg">0.1. ffmpeg</h3>
+<p>Убедись, что установлен ffmpeg</p>
+<p>Для <strong>Linux</strong> Ubuntu так:</p>
+<pre><code class="language-bash">sudo apt-get install libportaudio2 python3-pyaudio portaudio19-dev python3-dev build-essential ffmpeg
+</code></pre>
+<p>Для <strong>MacOs</strong>:</p>
+<pre><code class="language-bash">brew install ffmpeg
+</code></pre>
+<p>Для <strong>Windows</strong>:</p>
+<p>Запустите терминал powershell от администратора и введите команду</p>
+<pre><code class="language-powershell">winget install ffmpeg
+</code></pre>
+<p>Важная поправка для Windows: <strong>НЕ</strong> ЗАПУСКАЙТЕ Python-часть на <strong>WSL</strong>, РАБОТАЙТЕ из-под винды напрямую! Я не тестировал под WSL, там будут танцы с бубном из-за звуковых устройств и портов.</p>
+<h3 id="02-docker">0.2. Docker</h3>
+<p>Docker вам понадобится, чтобы запустить:</p>
+<ul>
+<li>Базу данных (PostgreSQL) и Redis — на них держится память персонажа и обмен
+  контекстом между процессами</li>
+<li>Распознавание речи (Parakeet) — это способ по умолчанию</li>
+<li>Синтез речи: Fish TTS (хороший) или Simple TTS (слабее, зато без видеокарты)</li>
+<li>Систему фильтрации — по желанию</li>
+</ul>
+<p>Для работы контейнеров очень желательно чтобы ваш ПК / ноут имел:</p>
+<ul>
+<li>более 8G RAM</li>
+<li>не менее 4G VRAM</li>
+</ul>
+<p>Собственно, если нет Docker'а, и вам это нужно, <a href="https://www.docker.com/">установите</a> его!
+Для удобства можете поставить Docker Desktop.</p>
+<p>Совсем без Docker запуститься можно, но урезанно: синтез речи придётся поднимать
+скриптом <code>simple_tts_server.py</code>, распознавание речи переключить на локальный
+faster-whisper (<code>STT_BACKEND="fasterwhisper_local"</code>), а скрипт запускать с флагом
+<code>--no-redis</code>. Это рабочий режим для первого знакомства, но не основной.</p>
+<h2 id="1-uv">1. Установи UV менеджер на систему</h2>
+<p>UV - быстрый питонячий менеджер, и в нём сильно ускорен <code>pip install</code> + он проще управляет версиями питона и venv'ами.</p>
+<p><a href="https://docs.astral.sh/uv/getting-started/installation/">https://docs.astral.sh/uv/getting-started/installation/</a></p>
+<p>Устанавливается через консоль PowerShell даже под винду.</p>
+<p>Ставь через UV питон 3.10.9:</p>
+<pre><code class="language-bash">uv python install 3.10.9
+</code></pre>
+<p>Открой репозиторий в IDE, поддерживающей Python, например, в VS Code.</p>
+<p>Если вы работаете через git (есть доступ к этому репозиторию, то клонируйте его в папку через git clone).
+Если скачали откуда-то (гугл диск или что-то ещё), то распакуйте архив в папку и откройте эту папку в VS Code.</p>
+<p>Зайди в репозиторий из терминала</p>
+<pre><code class="language-bash">cd папка_репозитория
+</code></pre>
+<p>После этого открой терминал, поставь venv</p>
+<pre><code class="language-bash">uv venv --python 3.10.9
+</code></pre>
+<blockquote>
+<p>(опционально) Для удобства работы в VS Code, выбери в VS Code Python-файл какой-нибудь, и выбери в интерпретаторах python исполняемый файл из папки venv</p>
+</blockquote>
+<details><summary>Старый базовый способ без UV</summary>
+
+Ставьте сами питон нужной версии и создайте окружение через VS Code, либо базовой командой по типу
+
+
+<pre><code class="language-bash">python -m venv .venv
+# активируйте этот venv, потом
+pip install uv
+</code></pre>
+
+
+</details>
+
+<h2 id="2-fish-tts-stt">2. <strong>ОПЦИОНАЛЬНО: ДЛЯ КРУТОЙ FISH TTS и STT</strong></h2>
+<p>Убедись, что есть CUDA и CuDNN</p>
+<p>Для TTS и STT точно понадобится:</p>
+<ul>
+<li>Nvidia Cuda <a href="https://developer.nvidia.com/cuda-12-9-0-download-archive">12.9</a> 3.1 G</li>
+<li>Nvidia <a href="https://developer.nvidia.com/cudnn-9-15-0-download-archive">CuDNN 9.15</a> 700 MB</li>
+</ul>
+<details><summary>CUDNN для WINDOWS + Path (обязательно!)</summary>
+
+Нужно добавить CUDNN в Path (переменные среды и путь) Windows, как правило установщики Nvidia этого не делают как нужно!!
+Если этого не сделать, будут проблемы с запуском STT модели на CUDA.
+
+как добавить база есть тут <https://remontka.pro/add-to-path-variable-windows/>
+
+в PATH нужно добавить путь к bin от cudnn:
+
+`C:\Program Files\NVIDIA\CUDNN\v9.15\bin\12.9`
+
+</details>
+
+<p>После установки всех "куд" перезагрузись</p>
+<hr />
+<h2 id="3">3. Поставь зависимости</h2>
+<p>В терминале IDE, в папке репозитория!
+Чтобы не париться, сразу ставь все группы зависимости.</p>
+<pre><code class="language-bash">uv sync --all-groups
+</code></pre>
+<details>
+  <summary>Старый способ</summary>
+
+  ```bash
+  uv pip install -r pyproject.toml
+  ```
+
+</details>
+
+<h2 id="4-text-to-speech-tts">4. Установка Text To Speech (TTS)</h2>
+<p>TTS можно ставить 2 способами - ПРОСТОЙ (зависимость, Vosk) и КРУТОЙ (FishTTS, Docker)</p>
+<p>Если ставите сложным способом, 4.1 можно пропустить.</p>
+<h3 id="41-tts">4.1 Простой способ для TTS</h3>
+<pre><code class="language-bash">uv pip install --group simpletts
+</code></pre>
+<h3 id="5-stt">5. Ставим STT (распознавание речи)</h3>
+<p>Способов два, выбирается переменной <code>STT_BACKEND</code> в <code>.env</code>.</p>
+<p><strong>Parakeet (по умолчанию, в Docker).</strong> Ничего ставить в Python-окружение не надо —
+модель крутится в контейнере, скрипт ходит к ней по HTTP. Контейнер поднимается
+на шаге 7 вместе с остальными. В <code>.env</code> это <code>STT_BACKEND="parakeet"</code>.</p>
+<p><strong>faster-whisper локально.</strong> Если не хотите Docker под распознавание. Тогда ставим
+зависимости:</p>
+<pre><code class="language-bash">uv pip install --group stt
+</code></pre>
+<p>Если есть CUDA, дополнительно:</p>
+<pre><code class="language-bash">uv pip install --group gpu
+</code></pre>
+<p>и в <code>.env</code> укажите <code>STT_BACKEND="fasterwhisper_local"</code> и <code>STT_COMPUTE_DEVICE="cuda"</code>
+(изначально там <code>cpu</code>). Настройка <code>.env</code> будет ДАЛЕЕ, на этапе CONFIGURE.</p>
+<p>При первом запуске модель качается из сети, может понадобиться впн.</p>
+<p>Перед этим для pydub понадобится <strong>ffmpeg</strong>:</p>
+<ul>
+<li>Под <strong>Windows</strong> легче ставить через PowerShell <code>winget install ffmpeg</code></li>
+<li>под <strong>Linux</strong> Ubuntu это <code>sudo apt-get install ffmpeg</code></li>
+<li>под <strong>MacOs</strong> <code>brew install ffmpeg</code>.</li>
+</ul>
+<p>При запуске финального скрипта ещё будет качаться STT модель, может понадобится впн.</p>
+<h2 id="6-docker-">6. Docker-сервисы</h2>
+<p>Всё, кроме контейнеров, уже установлено. Осталось поднять сервисы.</p>
+<p>Compose-файлы лежат <strong>в корне репозитория</strong> и разбиты по сервисам:</p>
+<table>
+<thead>
+<tr>
+<th>Файл</th>
+<th>Что поднимает</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>docker-compose.yml</code></td>
+<td>PostgreSQL и Redis — база, нужна всегда</td>
+</tr>
+<tr>
+<td><code>docker-compose.tts.yml</code></td>
+<td>Fish TTS, видеокарта NVIDIA</td>
+</tr>
+<tr>
+<td><code>docker-compose.tts-mac.yml</code></td>
+<td>Fish TTS на Apple Silicon (MPS)</td>
+</tr>
+<tr>
+<td><code>docker-compose.simpletts.yml</code></td>
+<td>Simple TTS, только процессор</td>
+</tr>
+<tr>
+<td><code>docker-compose.pipertts.yml</code></td>
+<td>Piper TTS</td>
+</tr>
+<tr>
+<td><code>docker-compose.stt.yml</code></td>
+<td>Parakeet — распознавание речи</td>
+</tr>
+<tr>
+<td><code>docker-compose.filter.yml</code></td>
+<td>Система фильтрации</td>
+</tr>
+</tbody>
+</table>
+<p>Вручную перечислять их при каждом запуске не нужно. Скопируйте пример
+и оставьте в нём то, что вам нужно:</p>
+<pre><code class="language-bash">cp docker-compose.override.yml.example docker-compose.override.yml
+</code></pre>
+<p>Внутри — список <code>include</code>, где раскомментируете свои строчки. TTS выбирается
+<strong>один</strong>: либо Fish под NVIDIA, либо Fish под Mac, либо Simple без видеокарты.
+Файл <code>docker-compose.override.yml</code> в репозиторий не коммитится и остаётся
+на вашей машине.</p>
+<p>Дальше поднимаете всё одной командой из корня репозитория:</p>
+<pre><code class="language-bash">docker compose up -d --build
+</code></pre>
+<p>Docker сам подхватит <code>docker-compose.override.yml</code>.</p>
+<blockquote>
+<p>Пароль базы в <code>docker-compose.yml</code> — заглушка. Задайте свой там же и продублируйте
+его в <code>.env.postgres</code> (шаблон — <code>.env.postgres.example</code>).</p>
+</blockquote>
+<p>Проверить, что поднялось:</p>
+<pre><code class="language-bash">docker compose ps
+</code></pre>
+<p>Ожидаемые контейнеры: <code>nettyan_db</code>, <code>nettyan_redis</code>, плюс выбранные TTS/STT/фильтр.</p>
+<p>Если фильтр вам сейчас не нужен, а вы его подняли — можно просто остановить
+его контейнер, остальное продолжит работать.</p>
+<h2 id="_1">Финал</h2>
+<p>Вы завершили установку, можете вернуться в <a href="../">содержание</a> и оттуда перейти к конфигурации.</p>
+<h2 id="_2">Дополнительно</h2>
+<p>Если нужны конкретные группы (зависимостей) из pyproject.toml, то:</p>
+<pre><code class="language-bash">uv sync --group dev --group simpletts --group stt
+</code></pre>
+<p>и сколько угодно групп какие вам нужны.</p>
+<p>Но изначально мы ставили под все зависимости.</p></div>
+            </div>
+        </div>
+
+        <footer class="col-md-12">
+            <hr>
+            <p>Documentation built with <a href="https://www.mkdocs.org/">MkDocs</a>.</p>
+        </footer>
+        <script src="../js/bootstrap.bundle.min.js"></script>
+        <script>
+            var base_url = "..",
+                shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
+        </script>
+        <script src="../js/base.js"></script>
+        <script src="../search/main.js"></script>
+
+        <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="searchModalLabel">Search</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>From here you can search these documents. Enter your search terms below.</p>
+                <form>
+                    <div class="form-group">
+                        <input type="search" class="form-control" placeholder="Search..." id="mkdocs-search-query" title="Type search term here">
+                    </div>
+                </form>
+                <div id="mkdocs-search-results" data-no-results-text="No results found"></div>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div><div class="modal" id="mkdocs_keyboard_modal" tabindex="-1" role="dialog" aria-labelledby="keyboardModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="keyboardModalLabel">Keyboard Shortcuts</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th style="width: 20%;">Keys</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="help shortcut"><kbd>?</kbd></td>
+                    <td>Open this help</td>
+                  </tr>
+                  <tr>
+                    <td class="next shortcut"><kbd>n</kbd></td>
+                    <td>Next page</td>
+                  </tr>
+                  <tr>
+                    <td class="prev shortcut"><kbd>p</kbd></td>
+                    <td>Previous page</td>
+                  </tr>
+                  <tr>
+                    <td class="search shortcut"><kbd>s</kbd></td>
+                    <td>Search</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div>
+
+    </body>
+</html>

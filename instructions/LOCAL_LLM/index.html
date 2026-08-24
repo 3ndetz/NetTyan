@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        <meta name="author" content="3ndetz">
+        
+        <link rel="shortcut icon" href="../../img/favicon.ico">
+        <title>Local LLM - NetTyan</title>
+        <link href="../../css/bootstrap.min.css" rel="stylesheet">
+        <link href="../../css/fontawesome.min.css" rel="stylesheet">
+        <link href="../../css/brands.min.css" rel="stylesheet">
+        <link href="../../css/solid.min.css" rel="stylesheet">
+        <link href="../../css/v4-font-face.min.css" rel="stylesheet">
+        <link href="../../css/base.css" rel="stylesheet">
+        <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" >
+        <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github-dark.min.css" disabled>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+        <script>hljs.highlightAll();</script> 
+    </head>
+
+    <body>
+        <div class="navbar fixed-top navbar-expand-lg navbar-dark bg-primary">
+            <div class="container">
+                <a class="navbar-brand" href="../..">NetTyan</a>
+                <!-- Expander button -->
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Expanded navigation -->
+                <div id="navbar-collapse" class="navbar-collapse collapse">
+                        <!-- Main navigation -->
+                        <ul class="nav navbar-nav">
+                            <li class="nav-item">
+                                <a href="../.." class="nav-link">Index</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../../0_INSTALLATION/" class="nav-link">0_Installation</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../../1_CONFIG/" class="nav-link">1_Configuration</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../../2_USAGE/" class="nav-link">2_Usage</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../../CUSTOMIZATION/" class="nav-link">3_Customization</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../../DEVELOP/" class="nav-link">4_Development</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../../TROUBLESHOOTING/" class="nav-link">Troubleshooting</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../../getting-started/" class="nav-link">Getting Started</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle active" aria-current="page" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Instructions</a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="./" class="dropdown-item active" aria-current="page">Local LLM</a>
+</li>
+                                    
+<li>
+    <a href="../SOUNDS/" class="dropdown-item">Свои звуки и голос</a>
+</li>
+                                </ul>
+                            </li>
+                        </ul>
+
+                    <ul class="nav navbar-nav ms-md-auto">
+                        <li class="nav-item">
+                            <a href="#" class="nav-link" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">
+                                <i class="fa fa-search"></i> Search
+                            </a>
+                        </li>
+                            <li class="nav-item">
+                                <a rel="prev" href="../../getting-started/" class="nav-link">
+                                    <i class="fa fa-arrow-left"></i> Previous
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a rel="next" href="../SOUNDS/" class="nav-link">
+                                    Next <i class="fa fa-arrow-right"></i>
+                                </a>
+                            </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row">
+                    <div class="col-md-3"><div class="navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
+    <div class="navbar-header">
+        <button type="button" class="navbar-toggler collapsed" data-bs-toggle="collapse" data-bs-target="#toc-collapse" title="Table of Contents">
+            <span class="fa fa-angle-down"></span>
+        </button>
+    </div>
+
+    
+    <div id="toc-collapse" class="navbar-collapse collapse card bg-body-tertiary">
+        <ul class="nav flex-column">
+            
+            <li class="nav-item" data-bs-level="1"><a href="#local-llm" class="nav-link">Local LLM</a>
+              <ul class="nav flex-column">
+            <li class="nav-item" data-bs-level="2"><a href="#1-lm-studio" class="nav-link">1. Скачайте и установите LM Studio</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#2-lm-studio-sainemo" class="nav-link">2. Запустите LM Studio и скачайте модели. Нажмите значок поиска и например вбейте sainemo</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#3-api-" class="nav-link">3. Подсоедините его API-сервер</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+              </ul>
+            </li>
+        </ul>
+    </div>
+</div></div>
+                    <div class="col-md-9" role="main">
+
+<h1 id="local-llm">Local LLM</h1>
+<p>Запуск LLM локально на примере LM Studio.</p>
+<h2 id="1-lm-studio">1. Скачайте и установите <a href="https://lmstudio.ai/">LM Studio</a></h2>
+<h2 id="2-lm-studio-sainemo">2. Запустите LM Studio и скачайте модели. Нажмите значок поиска и например вбейте <code>sainemo</code></h2>
+<p><img alt="alt text" src="../images/LOCAL_LLM/image.png" /></p>
+<p>Выберите квантизацию в зависимости от доступной VRAM видеокарты или просто RAM для маков:</p>
+<p><img alt="alt text" src="../images/LOCAL_LLM/image-1.png" /></p>
+<p>Q2 уже совсем малокачественный и туповатый, но заведётся на 6G VRAM, Q3 на 8G, Q4 на 8G+, выше Q4 смысла ставить особо нет.</p>
+<p>Загрузите модель и протестите, что она работает в чате. Контекст ставьте 10к токенов, это надо для агентной части.</p>
+<p>Оставьте модель загруженной далее.</p>
+<p>Также скачайте обязательно маленькую embedding-модельку <code>cm4ker/USER-bge-m3-Q4_K_M-GGUF</code> (вставьте в окно поиска его), 250MB, она нужна для RAG-системы. Но если не поставите, тоже будет работать, просто без одной фичи.</p>
+<h2 id="3-api-">3. Подсоедините его API-сервер</h2>
+<p>Запустите его API сервер и установите порт тот же, что в конфиге <code>.env</code> указан для LM Studio</p>
+<p><img alt="alt text" src="../images/LOCAL_LLM/image-2.png" /></p>
+<p>Все переменные</p>
+<ul>
+<li>LM_STUDIO_API_BASE</li>
+<li>lm_studio_api_ext</li>
+<li>lm_studio_api</li>
+</ul>
+<p>должны вести на этот локальный сервер <code>http://localhost:22227/v1</code>, где 22227 - это этот порт, который мы только что указали. Если не работает, попробуйте ввести адрес из самого LM Studio <img alt="alt text" src="../images/LOCAL_LLM/image-3.png" /></p>
+<p>(вместо localhost, <code>/v1</code> должно остаться)</p>
+<p>Посмотрите, чтобы в вашем <code>.env</code> было чётко указано</p>
+<p><code>CORE_LLM_MODEL_NAME="lm_studio/"</code> и только 1 раз, т.е. без других CORE_LLM_MODEL_NAME объявленных ниже и не закомментированных при помощи <code>#</code>.</p></div>
+            </div>
+        </div>
+
+        <footer class="col-md-12">
+            <hr>
+            <p>Documentation built with <a href="https://www.mkdocs.org/">MkDocs</a>.</p>
+        </footer>
+        <script src="../../js/bootstrap.bundle.min.js"></script>
+        <script>
+            var base_url = "../..",
+                shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
+        </script>
+        <script src="../../js/base.js"></script>
+        <script src="../../search/main.js"></script>
+
+        <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="searchModalLabel">Search</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>From here you can search these documents. Enter your search terms below.</p>
+                <form>
+                    <div class="form-group">
+                        <input type="search" class="form-control" placeholder="Search..." id="mkdocs-search-query" title="Type search term here">
+                    </div>
+                </form>
+                <div id="mkdocs-search-results" data-no-results-text="No results found"></div>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div><div class="modal" id="mkdocs_keyboard_modal" tabindex="-1" role="dialog" aria-labelledby="keyboardModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="keyboardModalLabel">Keyboard Shortcuts</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th style="width: 20%;">Keys</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="help shortcut"><kbd>?</kbd></td>
+                    <td>Open this help</td>
+                  </tr>
+                  <tr>
+                    <td class="next shortcut"><kbd>n</kbd></td>
+                    <td>Next page</td>
+                  </tr>
+                  <tr>
+                    <td class="prev shortcut"><kbd>p</kbd></td>
+                    <td>Previous page</td>
+                  </tr>
+                  <tr>
+                    <td class="search shortcut"><kbd>s</kbd></td>
+                    <td>Search</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div>
+
+    </body>
+</html>

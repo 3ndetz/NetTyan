@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        <meta name="author" content="3ndetz">
+        
+        <link rel="shortcut icon" href="../img/favicon.ico">
+        <title>3_Customization - NetTyan</title>
+        <link href="../css/bootstrap.min.css" rel="stylesheet">
+        <link href="../css/fontawesome.min.css" rel="stylesheet">
+        <link href="../css/brands.min.css" rel="stylesheet">
+        <link href="../css/solid.min.css" rel="stylesheet">
+        <link href="../css/v4-font-face.min.css" rel="stylesheet">
+        <link href="../css/base.css" rel="stylesheet">
+        <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" >
+        <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github-dark.min.css" disabled>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+        <script>hljs.highlightAll();</script> 
+    </head>
+
+    <body>
+        <div class="navbar fixed-top navbar-expand-lg navbar-dark bg-primary">
+            <div class="container">
+                <a class="navbar-brand" href="..">NetTyan</a>
+                <!-- Expander button -->
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Expanded navigation -->
+                <div id="navbar-collapse" class="navbar-collapse collapse">
+                        <!-- Main navigation -->
+                        <ul class="nav navbar-nav">
+                            <li class="nav-item">
+                                <a href=".." class="nav-link">Index</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../0_INSTALLATION/" class="nav-link">0_Installation</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../1_CONFIG/" class="nav-link">1_Configuration</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../2_USAGE/" class="nav-link">2_Usage</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="./" class="nav-link active" aria-current="page">3_Customization</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../DEVELOP/" class="nav-link">4_Development</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../TROUBLESHOOTING/" class="nav-link">Troubleshooting</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../getting-started/" class="nav-link">Getting Started</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Instructions</a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="../instructions/LOCAL_LLM/" class="dropdown-item">Local LLM</a>
+</li>
+                                    
+<li>
+    <a href="../instructions/SOUNDS/" class="dropdown-item">Свои звуки и голос</a>
+</li>
+                                </ul>
+                            </li>
+                        </ul>
+
+                    <ul class="nav navbar-nav ms-md-auto">
+                        <li class="nav-item">
+                            <a href="#" class="nav-link" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">
+                                <i class="fa fa-search"></i> Search
+                            </a>
+                        </li>
+                            <li class="nav-item">
+                                <a rel="prev" href="../2_USAGE/" class="nav-link">
+                                    <i class="fa fa-arrow-left"></i> Previous
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a rel="next" href="../DEVELOP/" class="nav-link">
+                                    Next <i class="fa fa-arrow-right"></i>
+                                </a>
+                            </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row">
+                    <div class="col-md-3"><div class="navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
+    <div class="navbar-header">
+        <button type="button" class="navbar-toggler collapsed" data-bs-toggle="collapse" data-bs-target="#toc-collapse" title="Table of Contents">
+            <span class="fa fa-angle-down"></span>
+        </button>
+    </div>
+
+    
+    <div id="toc-collapse" class="navbar-collapse collapse card bg-body-tertiary">
+        <ul class="nav flex-column">
+            
+            <li class="nav-item" data-bs-level="1"><a href="#3_customization" class="nav-link">3_Customization</a>
+              <ul class="nav flex-column">
+            <li class="nav-item" data-bs-level="2"><a href="#_1" class="nav-link">Персональность</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#_2" class="nav-link">Голос персонажа</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#_4" class="nav-link">Звуки интерфейса</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#_7" class="nav-link">Отдельная инструкция</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+              </ul>
+            </li>
+        </ul>
+    </div>
+</div></div>
+                    <div class="col-md-9" role="main">
+
+<h1 id="3_customization">3_Customization</h1>
+<p>Как кастомизировать персонажа.</p>
+<h2 id="_1">Персональность</h2>
+<p>Промпты персонажа лежат в <code>resources/Characters/&lt;ваш_персонаж&gt;/personalities.yml</code>.
+Общие промпты, не привязанные к персонажу (способности, агенты, формат вызова
+инструментов), — в <code>resources/Prompts/</code>.</p>
+<p>Основное описание роли и характера указано в streamer_abstract:</p>
+<p>вы можете изменить это описание под вашего персонажа. Это промпт для LLM.
+и сами мини-промпты команд и агентов захардкожены (указаны в коде напрямую) в <code>src/agent/core_agent.py</code> и в <code>src\agent\multi\reaction_agent.py</code></p>
+<h2 id="_2">Голос персонажа</h2>
+<p>Синтез с клонированием голоса работает так: на каждую эмоцию есть короткий
+образец голоса и его точная расшифровка. Движок слышит образец, читает
+расшифровку и произносит новый текст этим же голосом с этой же интонацией.</p>
+<p>Файлы лежат в <code>resources/Characters/&lt;ваш_персонаж&gt;/Voice/</code>, а связь
+«эмоция → файл → расшифровка» описана в <code>refs_manifest.yml</code>:</p>
+<pre><code class="language-yaml">neutral:
+  wav: neutral          # файл neutral.wav в этой же папке, без расширения
+  text: Чем могу быть полезен?   # ровно то, что в нём произнесено
+</code></pre>
+<p>В поставке лежат образцы, синтезированные обычным TTS, — чтобы проект завёлся
+из коробки. Свой персонаж начинается с их замены.</p>
+<h3 id="_3">Как поставить свой голос</h3>
+<ol>
+<li>Запишите или синтезируйте образцы. Хорошо работают фрагменты <strong>3–10 секунд</strong>,
+   один говорящий, без музыки и шума. Слишком короткий образец (меньше двух
+   секунд) даёт нестабильный результат, слишком длинный — ничего не добавляет.</li>
+<li>Сохраните как <strong>WAV, моно, 44.1 кГц, 16 бит</strong>. Проверить и привести файл:</li>
+</ol>
+<p><code>bash
+   ffprobe -v error -show_entries stream=channels,sample_rate,bits_per_raw_sample -of default=nw=1 mysound.wav
+   ffmpeg -i mysound.wav -ac 1 -ar 44100 -c:a pcm_s16le resources/Characters/MyChar/Voice/neutral.wav</code></p>
+<ol>
+<li>Пропишите в <code>refs_manifest.yml</code> эмоцию, имя файла без <code>.wav</code> и <strong>точную</strong>
+   расшифровку. Расхождение расшифровки со звуком — главная причина, почему
+   клонирование звучит криво.</li>
+<li>Эмоций может быть сколько угодно. Обязательна одна — <code>neutral</code>: если агент
+   выдаст эмоцию, которой нет в манифесте, возьмётся она.</li>
+</ol>
+<p>Если используете простой синтез вместо клонирования, образцы не нужны —
+там голос выбирается параметром <code>speaker_id</code> (1–6) в <code>simple_tts_server.py</code>.</p>
+<h2 id="_4">Звуки интерфейса</h2>
+<p>Это короткие сигналы, которыми персонаж озвучивает происходящее: включение,
+ошибка, бан слова, запись в базу, критический отказ. Агент умеет проигрывать их
+сам — список доступных имён он получает как раз из манифеста.</p>
+<p>Лежат в <code>resources/Audio/fx/</code>, связь «имя события → файл» в <code>fx_manifest.yml</code>.</p>
+<p>Всё, что идёт в поставке, сделано самим проектом: сигналы из <code>alarms/</code>
+синтезированы скриптом <code>tools/make_fx_sounds.py</code>, реплики диктора из <code>records/</code>
+получены синтезом речи. Чужих сэмплов в репозитории нет и быть не должно —
+звук из игр, фильмов и роликов сюда класть нельзя, даже «на время».</p>
+<h3 id="_5">Как устроен манифест</h3>
+<p>Простой случай — имя события и путь к файлу:</p>
+<pre><code class="language-yaml">error: records/error.wav
+bell: alarms/bell.wav
+</code></pre>
+<p>Составной — список из нескольких сигналов подряд:</p>
+<pre><code class="language-yaml">starting:
+- poweron          # имя другого сигнала из этого же манифеста
+- none             # короткая тишина-пауза
+- powerstarting
+</code></pre>
+<p>Внутри последовательности доступны два особых элемента:</p>
+<pre><code class="language-yaml">wiped_state:
+- sequence: fatal_errored   # вложенная последовательность
+  delay: 4                  # пауза перед ней, секунды
+  wait: True                # дождаться её конца, а не запускать параллельно
+- bell
+</code></pre>
+<h3 id="_6">Как заменить сигналы своими</h3>
+<p>Проще всего — поправить генератор и пересобрать:</p>
+<pre><code class="language-bash">python tools/make_fx_sounds.py --list   # что вообще создаётся
+python tools/make_fx_sounds.py          # пересоздать все сигналы
+</code></pre>
+<p>Внутри <code>build()</code> каждый сигнал собирается из примитивов: <code>tone</code> (тон, при
+указании <code>freq_end</code> — свип), <code>noise</code> (шум), <code>envelope</code> (сглаживание краёв,
+без него на стыке щелчок), <code>decay</code> (затухание), <code>mix</code> (наложение), <code>seq</code>
+(подряд), <code>silence</code> (пауза). Скрипту не нужны зависимости, только стандартная
+библиотека.</p>
+<p>Если хотите положить готовые файлы вместо синтеза:</p>
+<ol>
+<li>Приведите к <strong>WAV, моно, 44.1 кГц, 16 бит</strong> той же командой <code>ffmpeg</code>, что и
+   для голоса.</li>
+<li>Положите в <code>resources/Audio/fx/alarms/</code> или <code>records/</code>.</li>
+<li>Пропишите путь в <code>fx_manifest.yml</code> напротив нужного имени события.</li>
+<li>Держите сигналы короткими. Всё, что длиннее двух секунд, персонаж будет
+   перебивать собственной речью.</li>
+</ol>
+<p>Ключ <code>none</code> должен остаться на месте — он используется как пауза внутри
+последовательностей.</p>
+<p>Если файл в манифесте указан, а на диске его нет, воспроизведение просто
+пропускается: проект не падает, но и звука не будет.</p>
+<h2 id="_7">Отдельная инструкция</h2>
+<p>Пошаговая замена звуков со всеми форматами и разбором частых проблем —
+<a href="../instructions/SOUNDS/">Свои звуки и голос</a>.</p></div>
+            </div>
+        </div>
+
+        <footer class="col-md-12">
+            <hr>
+            <p>Documentation built with <a href="https://www.mkdocs.org/">MkDocs</a>.</p>
+        </footer>
+        <script src="../js/bootstrap.bundle.min.js"></script>
+        <script>
+            var base_url = "..",
+                shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
+        </script>
+        <script src="../js/base.js"></script>
+        <script src="../search/main.js"></script>
+
+        <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="searchModalLabel">Search</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>From here you can search these documents. Enter your search terms below.</p>
+                <form>
+                    <div class="form-group">
+                        <input type="search" class="form-control" placeholder="Search..." id="mkdocs-search-query" title="Type search term here">
+                    </div>
+                </form>
+                <div id="mkdocs-search-results" data-no-results-text="No results found"></div>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div><div class="modal" id="mkdocs_keyboard_modal" tabindex="-1" role="dialog" aria-labelledby="keyboardModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="keyboardModalLabel">Keyboard Shortcuts</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th style="width: 20%;">Keys</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="help shortcut"><kbd>?</kbd></td>
+                    <td>Open this help</td>
+                  </tr>
+                  <tr>
+                    <td class="next shortcut"><kbd>n</kbd></td>
+                    <td>Next page</td>
+                  </tr>
+                  <tr>
+                    <td class="prev shortcut"><kbd>p</kbd></td>
+                    <td>Previous page</td>
+                  </tr>
+                  <tr>
+                    <td class="search shortcut"><kbd>s</kbd></td>
+                    <td>Search</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div>
+
+    </body>
+</html>

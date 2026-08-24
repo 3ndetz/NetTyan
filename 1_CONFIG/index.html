@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        <meta name="author" content="3ndetz">
+        
+        <link rel="shortcut icon" href="../img/favicon.ico">
+        <title>1_Configuration - NetTyan</title>
+        <link href="../css/bootstrap.min.css" rel="stylesheet">
+        <link href="../css/fontawesome.min.css" rel="stylesheet">
+        <link href="../css/brands.min.css" rel="stylesheet">
+        <link href="../css/solid.min.css" rel="stylesheet">
+        <link href="../css/v4-font-face.min.css" rel="stylesheet">
+        <link href="../css/base.css" rel="stylesheet">
+        <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" >
+        <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github-dark.min.css" disabled>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+        <script>hljs.highlightAll();</script> 
+    </head>
+
+    <body>
+        <div class="navbar fixed-top navbar-expand-lg navbar-dark bg-primary">
+            <div class="container">
+                <a class="navbar-brand" href="..">NetTyan</a>
+                <!-- Expander button -->
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Expanded navigation -->
+                <div id="navbar-collapse" class="navbar-collapse collapse">
+                        <!-- Main navigation -->
+                        <ul class="nav navbar-nav">
+                            <li class="nav-item">
+                                <a href=".." class="nav-link">Index</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../0_INSTALLATION/" class="nav-link">0_Installation</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="./" class="nav-link active" aria-current="page">1_Configuration</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../2_USAGE/" class="nav-link">2_Usage</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../CUSTOMIZATION/" class="nav-link">3_Customization</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../DEVELOP/" class="nav-link">4_Development</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../TROUBLESHOOTING/" class="nav-link">Troubleshooting</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../getting-started/" class="nav-link">Getting Started</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Instructions</a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="../instructions/LOCAL_LLM/" class="dropdown-item">Local LLM</a>
+</li>
+                                    
+<li>
+    <a href="../instructions/SOUNDS/" class="dropdown-item">Свои звуки и голос</a>
+</li>
+                                </ul>
+                            </li>
+                        </ul>
+
+                    <ul class="nav navbar-nav ms-md-auto">
+                        <li class="nav-item">
+                            <a href="#" class="nav-link" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">
+                                <i class="fa fa-search"></i> Search
+                            </a>
+                        </li>
+                            <li class="nav-item">
+                                <a rel="prev" href="../0_INSTALLATION/" class="nav-link">
+                                    <i class="fa fa-arrow-left"></i> Previous
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a rel="next" href="../2_USAGE/" class="nav-link">
+                                    Next <i class="fa fa-arrow-right"></i>
+                                </a>
+                            </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row">
+                    <div class="col-md-3"><div class="navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
+    <div class="navbar-header">
+        <button type="button" class="navbar-toggler collapsed" data-bs-toggle="collapse" data-bs-target="#toc-collapse" title="Table of Contents">
+            <span class="fa fa-angle-down"></span>
+        </button>
+    </div>
+
+    
+    <div id="toc-collapse" class="navbar-collapse collapse card bg-body-tertiary">
+        <ul class="nav flex-column">
+            
+            <li class="nav-item" data-bs-level="1"><a href="#1_configuration" class="nav-link">1_Configuration</a>
+              <ul class="nav flex-column">
+            <li class="nav-item" data-bs-level="2"><a href="#dotenv-configuration" class="nav-link">Dotenv configuration</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#_1" class="nav-link">Финал</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+              </ul>
+            </li>
+        </ul>
+    </div>
+</div></div>
+                    <div class="col-md-9" role="main">
+
+<h1 id="1_configuration">1_Configuration</h1>
+<h2 id="dotenv-configuration">Dotenv configuration</h2>
+<p>В корневой папке проекта лежит <code>.env.example</code> файл с большинством важных настроек и переменных (он в той же папке, где <code>README.md</code>). Его надо переименовать в <code>.env</code>.</p>
+<p>Там есть разделы и переменные, их нужно просмотреть и настроить, где-то приведены ссылки и инструкции прямо там. Нужные комментарии там уже даны, следуйте прямо инструкциям из <code>.env.example</code> при настройке.</p>
+<p>Для первого запуска достаточно настроить только <strong>НЕОБХОДИМЫЕ</strong> переменные, затем можете продолжить на этапе <strong>кастомизации</strong>.</p>
+<h3 id="1">1. Персонаж и его имена</h3>
+<p>Имена больше не задаются в <code>.env</code> — они переехали в конфиг персонажа. В <code>.env</code>
+указывается только, какого персонажа запускать:</p>
+<pre><code class="language-dotenv">NETTYAN_CHARACTER_NAME=&quot;Worshiper&quot;
+</code></pre>
+<p>Это имя подпапки в <code>resources/Characters/</code>. Скопируйте <code>Worshiper</code> под своим
+названием и правьте копию — так эталонный персонаж останется целым.</p>
+<p>Сами имена лежат в <code>resources/Characters/&lt;ваш_персонаж&gt;/char_config.yml</code>:</p>
+<pre><code class="language-yaml">Names:
+  Default: Worshiper          # основное имя персонажа
+  Minecraft: Worshiper        # игровой ник, под ним он считает сообщения своими
+  Aliases:                    # как его ещё зовут в чате — по ним он узнаёт обращение
+    - Worshiper
+    - Воршипер
+    - Поклонник
+
+Socials:
+  TwitchChannelName: worshiper
+
+GodUsers:                     # «свои»: вы и сокомандники, их персонаж слушает особо
+  - Worshiper
+  - SomeGodUser
+</code></pre>
+<p>Поменяйте <code>Names</code> под своего персонажа, а в <code>GodUsers</code> добавьте свой ник.
+Если канала на Twitch пока нет, <code>TwitchChannelName</code> можно оставить как есть.</p>
+<h3 id="2-llm">2. LLM</h3>
+<p>Пока пропустим звуковые устройства и настройку STT, к ним можно вернуться на этапе кастомизации.</p>
+<p>Настройка LLM моделей и ключей API. Без этого ваш персонаж не сможет работать.</p>
+<p>Я рекомендую для теста подключить API ключ Mistral, у него хорошие бесплатные лимиты и работает без <em>сервиса смены интернет-региона</em>, просто регайтесь по РФ номеру.</p>
+<p>Название LLM в целом указано, на сайте Mistral есть и другие модели, можете потыкать, особенно если выбивает ошибку лимитов.</p>
+<pre><code class="language-dotenv">CORE_LLM_MODEL_NAME=&quot;mistral/pixtral-large-latest&quot;
+VISION_LLM_MODEL_NAME=&quot;mistral/pixtral-large-latest&quot;
+# filter
+MistralApiKey=&quot;&quot;
+MISTRAL_API_KEY = &quot;&quot;
+# Codestralcodestral/codestral-latest
+# CORE_LLM_MODEL_NAME=&quot;codestral/codestral-latest&quot;
+CODESTRAL_API_KEY = &quot;&quot;
+</code></pre>
+<p>Если захотите LLM по-мощнее и у вас есть <em>сервис смены интернет-региона</em>, можете подключать других провайдеров, надо просто сменить CORE_LLM_MODEL_NAME на нужный и указать соответствующий API ключ сервиса, всё есть если поскроллить ниже, там я накидал шаблоны разных сервисов, например, гугловский Gemini достаточно стабильный и тоже есть хорошие бесплатные лимиты.</p>
+<p>Также есть варик локально запускать LLM если у вас Mac 16G+ или VRAM 8G+, см. программу LM Studio. Нужно запустить программу, скачать LLM, запустить в нём локальный сервер, и в конфиге дать адрес и путь.</p>
+<p>Вот инструкция по локальному запуску и подключению LLM: <a href="../instructions/LOCAL_LLM/">Local LLM</a>. Ещё раз: не хватает ресурсов компа - не лезьте сюда!</p>
+<h3 id="3-stt">3. Распознавание речи (STT)</h3>
+<pre><code class="language-dotenv"># &quot;parakeet&quot; (по умолчанию, в Docker) или &quot;fasterwhisper_local&quot;
+STT_BACKEND=&quot;parakeet&quot;
+PARAKEET_API_URL=&quot;http://127.0.0.1:22233/v1/audio/transcriptions&quot;
+PARAKEET_LANGUAGE=&quot;ru&quot;
+</code></pre>
+<p>При <code>parakeet</code> должен быть поднят контейнер из <code>docker-compose.stt.yml</code>.
+При <code>fasterwhisper_local</code> вместо этого работают <code>FASTER_WHISPER_MODEL_NAME</code>
+и <code>STT_COMPUTE_DEVICE</code> (<code>cpu</code> или <code>cuda</code>).</p>
+<h3 id="4-tts">4. Синтез речи (TTS)</h3>
+<pre><code class="language-dotenv">TTS_ENDPOINT_URL=&quot;http://127.0.0.1:22231/&quot;
+</code></pre>
+<p>Один и тот же адрес и для Fish TTS, и для Simple TTS — какой контейнер подняли,
+тот и отвечает. Пустая строка полностью отключает озвучку.</p>
+<h3 id="5">5. Звуковые устройства</h3>
+<p>Секция sound devices: указывается <strong>полное</strong> название устройства вашего
+виртуального аудиокабеля. Осторожно с направлениями — здесь OUTPUT ведёт себя
+как микрофон, а INPUT как колонки, в <code>.env.example</code> про это есть пометка.</p>
+<h3 id="6">6. База данных</h3>
+<p>Логин и пароль PostgreSQL берутся из <code>.env.postgres</code> (шаблон —
+<code>.env.postgres.example</code>). Значения должны совпадать с теми, что стоят в
+<code>docker-compose.yml</code>, иначе скрипт не достучится до базы.</p>
+<h3 id="7-api">7. API площадок</h3>
+<p>Пока настраивается только Twitch — ключи в соответствующей секции <code>.env</code>.</p>
+<h2 id="_1">Финал</h2>
+<p>Вы завершили Конфигурацию, можете вернуться в <a href="../">содержание</a> и оттуда перейти к ИСПОЛЬЗОВАНИЮ (Usage).</p></div>
+            </div>
+        </div>
+
+        <footer class="col-md-12">
+            <hr>
+            <p>Documentation built with <a href="https://www.mkdocs.org/">MkDocs</a>.</p>
+        </footer>
+        <script src="../js/bootstrap.bundle.min.js"></script>
+        <script>
+            var base_url = "..",
+                shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
+        </script>
+        <script src="../js/base.js"></script>
+        <script src="../search/main.js"></script>
+
+        <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="searchModalLabel">Search</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>From here you can search these documents. Enter your search terms below.</p>
+                <form>
+                    <div class="form-group">
+                        <input type="search" class="form-control" placeholder="Search..." id="mkdocs-search-query" title="Type search term here">
+                    </div>
+                </form>
+                <div id="mkdocs-search-results" data-no-results-text="No results found"></div>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div><div class="modal" id="mkdocs_keyboard_modal" tabindex="-1" role="dialog" aria-labelledby="keyboardModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="keyboardModalLabel">Keyboard Shortcuts</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th style="width: 20%;">Keys</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="help shortcut"><kbd>?</kbd></td>
+                    <td>Open this help</td>
+                  </tr>
+                  <tr>
+                    <td class="next shortcut"><kbd>n</kbd></td>
+                    <td>Next page</td>
+                  </tr>
+                  <tr>
+                    <td class="prev shortcut"><kbd>p</kbd></td>
+                    <td>Previous page</td>
+                  </tr>
+                  <tr>
+                    <td class="search shortcut"><kbd>s</kbd></td>
+                    <td>Search</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div>
+
+    </body>
+</html>

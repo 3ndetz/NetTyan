@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        <meta name="author" content="3ndetz">
+        
+        <link rel="shortcut icon" href="../img/favicon.ico">
+        <title>2_Usage - NetTyan</title>
+        <link href="../css/bootstrap.min.css" rel="stylesheet">
+        <link href="../css/fontawesome.min.css" rel="stylesheet">
+        <link href="../css/brands.min.css" rel="stylesheet">
+        <link href="../css/solid.min.css" rel="stylesheet">
+        <link href="../css/v4-font-face.min.css" rel="stylesheet">
+        <link href="../css/base.css" rel="stylesheet">
+        <link id="hljs-light" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" >
+        <link id="hljs-dark" rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github-dark.min.css" disabled>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+        <script>hljs.highlightAll();</script> 
+    </head>
+
+    <body>
+        <div class="navbar fixed-top navbar-expand-lg navbar-dark bg-primary">
+            <div class="container">
+                <a class="navbar-brand" href="..">NetTyan</a>
+                <!-- Expander button -->
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Expanded navigation -->
+                <div id="navbar-collapse" class="navbar-collapse collapse">
+                        <!-- Main navigation -->
+                        <ul class="nav navbar-nav">
+                            <li class="nav-item">
+                                <a href=".." class="nav-link">Index</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../0_INSTALLATION/" class="nav-link">0_Installation</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../1_CONFIG/" class="nav-link">1_Configuration</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="./" class="nav-link active" aria-current="page">2_Usage</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../CUSTOMIZATION/" class="nav-link">3_Customization</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../DEVELOP/" class="nav-link">4_Development</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../TROUBLESHOOTING/" class="nav-link">Troubleshooting</a>
+                            </li>
+                            <li class="nav-item">
+                                <a href="../getting-started/" class="nav-link">Getting Started</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a href="#" class="nav-link dropdown-toggle" role="button" data-bs-toggle="dropdown"  aria-expanded="false">Instructions</a>
+                                <ul class="dropdown-menu">
+                                    
+<li>
+    <a href="../instructions/LOCAL_LLM/" class="dropdown-item">Local LLM</a>
+</li>
+                                    
+<li>
+    <a href="../instructions/SOUNDS/" class="dropdown-item">Свои звуки и голос</a>
+</li>
+                                </ul>
+                            </li>
+                        </ul>
+
+                    <ul class="nav navbar-nav ms-md-auto">
+                        <li class="nav-item">
+                            <a href="#" class="nav-link" data-bs-toggle="modal" data-bs-target="#mkdocs_search_modal">
+                                <i class="fa fa-search"></i> Search
+                            </a>
+                        </li>
+                            <li class="nav-item">
+                                <a rel="prev" href="../1_CONFIG/" class="nav-link">
+                                    <i class="fa fa-arrow-left"></i> Previous
+                                </a>
+                            </li>
+                            <li class="nav-item">
+                                <a rel="next" href="../CUSTOMIZATION/" class="nav-link">
+                                    Next <i class="fa fa-arrow-right"></i>
+                                </a>
+                            </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row">
+                    <div class="col-md-3"><div class="navbar-expand-md bs-sidebar hidden-print affix" role="complementary">
+    <div class="navbar-header">
+        <button type="button" class="navbar-toggler collapsed" data-bs-toggle="collapse" data-bs-target="#toc-collapse" title="Table of Contents">
+            <span class="fa fa-angle-down"></span>
+        </button>
+    </div>
+
+    
+    <div id="toc-collapse" class="navbar-collapse collapse card bg-body-tertiary">
+        <ul class="nav flex-column">
+            
+            <li class="nav-item" data-bs-level="1"><a href="#2_usage" class="nav-link">2_Usage</a>
+              <ul class="nav flex-column">
+            <li class="nav-item" data-bs-level="2"><a href="#1-run-workers" class="nav-link">1. Run workers</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#2-run-game" class="nav-link">2. Run game</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#3-configure-env" class="nav-link">3. Configure .env</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#4-running-script" class="nav-link">4. Running script</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+            <li class="nav-item" data-bs-level="2"><a href="#_1" class="nav-link">Финал</a>
+              <ul class="nav flex-column">
+              </ul>
+            </li>
+              </ul>
+            </li>
+        </ul>
+    </div>
+</div></div>
+                    <div class="col-md-9" role="main">
+
+<h1 id="2_usage">2_Usage</h1>
+<h2 id="1-run-workers">1. Run workers</h2>
+<p>База (PostgreSQL и Redis) нужна почти всегда, остальное по выбору. Полностью
+без контейнеров скрипт запускается только с <code>--no-redis</code> и урезанной озвучкой
+и распознаванием — см. установку.</p>
+<h3 id="11-docker-">1.1 Docker-сервисы</h3>
+<p>Как настроить Docker — в <a href="../0_INSTALLATION/">установке</a>, раздел 6. Если
+<code>docker-compose.override.yml</code> уже собран, поднимается всё одной командой из
+корня репозитория:</p>
+<pre><code class="language-bash">docker compose up -d
+</code></pre>
+<p>Контейнеры должны работать ДО запуска основного скрипта.</p>
+<h3 id="12-simple-tts-server-no-docker">1.2 Simple TTS server (NO Docker)</h3>
+<p>Вариант для ПРОСТОЙ более "слабой" версии TTS без интонаций и т.д.
+Откройте отдельный терминал, выполните пункты этого файла 4.1, 4.2, 4.3.</p>
+<h2 id="2-run-game">2. Run game</h2>
+<p>Игровая часть — мод <strong>UnionClef</strong>: <a href="https://github.com/3ndetz/unionclef">https://github.com/3ndetz/unionclef</a>
+(раньше назывался autoclef, старый репозиторий больше не обновляется).</p>
+<ol>
+<li>Поставьте <a href="https://fabricmc.net/">Fabric Loader</a> под версию Minecraft,
+   указанную в заголовке релиза.</li>
+<li>Скачайте <a href="https://github.com/3ndetz/unionclef/releases/latest">последний релиз</a>
+   и возьмите оттуда <strong>только один файл</strong> — основной, вида
+   <code>unionclef-&lt;версия_майнкрафта&gt;-&lt;версия_мода&gt;.jar</code>.</li>
+</ol>
+<blockquote>
+<p>В релизе рядом лежат <code>tungsten-*.jar</code> и <code>shredder-*.jar</code>. Их скачивать
+<strong>не нужно</strong>: они уже собраны внутрь основного файла. Положить их рядом
+с UnionClef нельзя, будет конфликт. Отдельно они пригодятся только тем,
+кто хочет один из этих модов сам по себе, без UnionClef.</p>
+</blockquote>
+<ol>
+<li>Положите скачанный jar в папку <code>.minecraft/mods/</code> и запустите игру.</li>
+</ol>
+<p>Проверить, что мод поднялся, можно командой <code>@help</code> в игровом чате.
+Внутри три подсистемы со своими префиксами команд: <code>@</code> — задачи бота,
+<code>#</code> — перемещение по блокам, <code>;</code> — точное движение.</p>
+<h2 id="3-configure-env">3. Configure .env</h2>
+<p>Удостоверьтесь, что вы правильно настроили <code>.env</code> файл.
+После любых изменений в нём нужно:</p>
+<ul>
+<li>открыть НОВЫЙ терминал</li>
+<li>закрыть старый и старую программу, если была запущена.</li>
+</ul>
+<p>В некоторых случаях требуется ПОЛНОСТЬЮ перезапустить VS Code или даже систему, если <code>.env</code> не обновился или изменена системная переменная пути.</p>
+<h2 id="4-running-script">4. Running script</h2>
+<h3 id="40">4.0. Зайдите в папку репозитория из терминала</h3>
+<p><code>cd этот_репозиторий</code> или где у вас папка с этим проектом.</p>
+<h3 id="41-activate-venv-if-not-yet-activated">4.1. Activate venv if not yet activated</h3>
+<p>For example, activating venv for windows</p>
+<pre><code class="language-bash">.venv\Scripts\activate
+</code></pre>
+<p>For linux / macOS</p>
+<pre><code class="language-bash">source .venv/bin/activate
+</code></pre>
+<h3 id="42-optional-start-simpletts-server">4.2. Optional: Start simpletts server</h3>
+<p>If you DON'T using Fish TTS from Docker, RUN this simple version of TTS.</p>
+<pre><code class="language-bash">python simple_tts_server.py
+</code></pre>
+<p>And wait for starting, downloading and installing models.
+You may need a proxy if not downloading.</p>
+<p>Do NOT <strong>stop</strong> the terminal console where it is running! This server should run in a background.</p>
+<h3 id="43-run-main-script">4.3. Run main script</h3>
+<p>Option 1:</p>
+<pre><code class="language-bash">cd src
+python main.py [params]
+</code></pre>
+<p>Option 2:</p>
+<pre><code class="language-bash">uv run nettyan [params]
+</code></pre>
+<p>Available params (сверено с <code>parse_args()</code> в <code>src/main.py</code>):</p>
+<table>
+<thead>
+<tr>
+<th>Флаг</th>
+<th>Длинный</th>
+<th>Что делает</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>-c</code></td>
+<td><code>--chat</code></td>
+<td>мультиагент с ChatAgent, нативный tool calling — для современных LLM</td>
+</tr>
+<tr>
+<td><code>-m</code></td>
+<td><code>--multi</code></td>
+<td>мультиагент</td>
+</tr>
+<tr>
+<td><code>-l</code></td>
+<td><code>--old</code></td>
+<td>старый autogpt-агент</td>
+</tr>
+<tr>
+<td><code>-n</code></td>
+<td><code>--no-agent</code></td>
+<td>не запускать игрового агента вообще</td>
+</tr>
+<tr>
+<td><code>-r</code></td>
+<td><code>--no-stt</code></td>
+<td>без распознавания речи</td>
+</tr>
+<tr>
+<td><code>-o</code></td>
+<td><code>--offline</code></td>
+<td>без соцсервисов (чат Twitch и прочее)</td>
+</tr>
+<tr>
+<td><code>-f</code></td>
+<td><code>--no-filter</code></td>
+<td>без фильтрации</td>
+</tr>
+<tr>
+<td><code>-s</code></td>
+<td><code>--stop-auto</code></td>
+<td>не стартовать агента автоматически</td>
+</tr>
+<tr>
+<td><code>-w</code></td>
+<td><code>--warmup</code></td>
+<td>прогреть TTS после старта</td>
+</tr>
+<tr>
+<td></td>
+<td><code>--no-redis</code></td>
+<td>вместо Redis использовать multiprocessing Manager</td>
+</tr>
+</tbody>
+</table>
+<p>Флаги без агента можно комбинировать. Сухой тестовый прогон без распознавания
+речи, соцсервисов и фильтра:</p>
+<pre><code class="language-bash">python main.py -rof
+</code></pre>
+<p>То же, но ещё и без Redis — если не поднимали контейнеры:</p>
+<pre><code class="language-bash">python main.py -rof --no-redis
+</code></pre>
+<p>Список выше сверен с кодом, но первоисточник всегда <code>src/main.py</code> — там же
+описания флагов.</p>
+<h2 id="_1">Финал</h2>
+<p>Вы попробовали использовать скрипт и он у вас запустился, теперь можете вернуться в <a href="../">содержание</a> и оттуда перейти к КАСТОМИЗАЦИИ.</p></div>
+            </div>
+        </div>
+
+        <footer class="col-md-12">
+            <hr>
+            <p>Documentation built with <a href="https://www.mkdocs.org/">MkDocs</a>.</p>
+        </footer>
+        <script src="../js/bootstrap.bundle.min.js"></script>
+        <script>
+            var base_url = "..",
+                shortcuts = {"help": 191, "next": 78, "previous": 80, "search": 83};
+        </script>
+        <script src="../js/base.js"></script>
+        <script src="../search/main.js"></script>
+
+        <div class="modal" id="mkdocs_search_modal" tabindex="-1" role="dialog" aria-labelledby="searchModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="searchModalLabel">Search</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>From here you can search these documents. Enter your search terms below.</p>
+                <form>
+                    <div class="form-group">
+                        <input type="search" class="form-control" placeholder="Search..." id="mkdocs-search-query" title="Type search term here">
+                    </div>
+                </form>
+                <div id="mkdocs-search-results" data-no-results-text="No results found"></div>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div><div class="modal" id="mkdocs_keyboard_modal" tabindex="-1" role="dialog" aria-labelledby="keyboardModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h4 class="modal-title" id="keyboardModalLabel">Keyboard Shortcuts</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th style="width: 20%;">Keys</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="help shortcut"><kbd>?</kbd></td>
+                    <td>Open this help</td>
+                  </tr>
+                  <tr>
+                    <td class="next shortcut"><kbd>n</kbd></td>
+                    <td>Next page</td>
+                  </tr>
+                  <tr>
+                    <td class="prev shortcut"><kbd>p</kbd></td>
+                    <td>Previous page</td>
+                  </tr>
+                  <tr>
+                    <td class="search shortcut"><kbd>s</kbd></td>
+                    <td>Search</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="modal-footer">
+            </div>
+        </div>
+    </div>
+</div>
+
+    </body>
+</html>
